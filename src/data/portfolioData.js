@@ -145,6 +145,15 @@ export const projects = [
     link: 'https://github.com/SaikatTalukder7/Flappy-Bird-Python',
     image: '/images/flappy.png',
   },
+  {
+    title: 'SkyCast',
+    description:
+      'A weather forecasting web application that provides real-time weather updates for any city, including temperature, humidity, and wind speed, along with simple health advice.',
+    tech: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'OpenWeather API'],
+    link: 'https://github.com/SaikatTalukder7/skycast',
+    liveLink: 'https://skycastlive.vercel.app/',
+    image: '/images/SkyCast.png',
+  },
 ]
 
 
