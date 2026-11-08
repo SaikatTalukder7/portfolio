@@ -154,6 +154,22 @@ export const projects = [
     liveLink: 'https://skycastlive.vercel.app/',
     image: '/images/SkyCast.png',
   },
+  {
+  title: 'X O Tic Tac Toe',
+  description:
+    'A modern Tic Tac Toe game featuring three visual themes and three game modes, including AI opponent, local multiplayer, and online multiplayer with shareable invite links.',
+  tech: [
+    'React',
+    'Vite',
+    'JavaScript',
+    'CSS3',
+    'PeerJS',
+    'WebRTC',
+  ],
+  link: 'https://github.com/SaikatTalukder7/tic-tac-toe',
+  liveLink: 'https://tictactoesaikat.vercel.app/',
+  image: '/images/TicTacToe.png',
+},
 ]
 
 
