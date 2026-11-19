@@ -1,130 +1,76 @@
-<h1 align="center">
-  Saikat Talukder · Personal Portfolio
-</h1>
+
+<h1 align="center">Saikat Talukder | Personal Portfolio</h1>
 
 <p align="center">
-  <strong>CSE Student · Cloud & DevOps Enthusiast</strong><br/>
+  CSE Student · Cloud & DevOps Enthusiast
+  <br/>
   Metropolitan University, Bangladesh
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React + Vite">
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel" alt="Vercel">
-  <img src="https://img.shields.io/badge/Status-Live-brightgreen?style=for-the-badge" alt="Status">
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify"/>
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License"/>
 </p>
 
 <p align="center">
-  <a href="https://saikattalukder7.vercel.app/">🌐 Live Portfolio</a> ·
+  <a href="https://saikattalukder7.vercel.app/">Vercel</a> ·
+  <a href="https://saikattalukder.netlify.app/">Netlify</a> ·
   <a href="https://github.com/SaikatTalukder7">GitHub</a> ·
   <a href="https://linkedin.com/in/saikattalukder7">LinkedIn</a>
 </p>
 
 ---
 
-## 👋 About
+## Overview
 
-This repository contains my personal portfolio website, developed to showcase my **academic journey, technical skills, projects, programming profiles, and career interests**.
+A modern, responsive personal portfolio built with React and Vite to showcase my academic background, technical skills, software projects, certifications, and professional interests.
 
-The website is built with **React and Vite**, with a responsive interface designed for desktop, tablet, and mobile devices.
+I am a Computer Science and Engineering student at Metropolitan University with a particular interest in Python, Cloud Computing, DevOps, and Software Engineering.
 
-My current career direction focuses on **Python-based Cloud & DevOps**, backend development, software engineering, and research-oriented opportunities.
+This portfolio serves as a central platform for presenting my work, documenting my learning journey, and connecting with professionals and potential collaborators.
 
----
+## Live Demo
 
-## 🌐 Live Website
+| Platform | Website |
+|----------|---------|
+| Vercel | [saikattalukder7.vercel.app](https://saikattalukder7.vercel.app/) |
+| Netlify | [saikattalukder.netlify.app](https://saikattalukder.netlify.app/) |
 
-<p align="center">
-  <a href="https://saikattalukder7.vercel.app/">
-    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-saikattalukder7.vercel.app-000000?style=for-the-badge&logo=vercel" alt="Live Portfolio">
-  </a>
-</p>
+## Features
 
----
+- Responsive design across desktop, tablet, and mobile devices
+- Light and dark theme support
+- Reusable React component architecture
+- Interactive project showcase with repository links
+- Technical skills and academic background
+- Certifications and programming profiles
+- Resume access and contact information
+- Automated deployment through GitHub integration
 
-## 📌 Portfolio Highlights
+## Technology Stack
 
-The website includes:
+| Technology | Purpose |
+|------------|---------|
+| React | Component-based user interface |
+| Vite | Development and production build |
+| JavaScript | Application logic and interactivity |
+| HTML5 | Web structure |
+| CSS3 | Styling and responsive layouts |
+| Git & GitHub | Version control and source management |
+| Vercel | Production deployment and hosting |
+| Netlify | Production deployment and hosting |
 
-* 🏠 Personal introduction
-* 👨‍💻 About section
-* 🛠️ Technical skills
-* 🚀 Featured projects
-* 🎓 Academic background
-* 🏆 Competitive programming profiles
-* 📜 Certifications and learning
-* 📄 Resume
-* 📬 Contact information
-* ☁️ Cloud & DevOps career interests
-
----
-
-## ✨ Key Features
-
-* **Responsive Layout**
-  Designed to work across desktop, tablet, and mobile devices.
-
-* **React Component Architecture**
-  Portfolio sections are organized into reusable React components.
-
-* **Modern Interface**
-  Clean and colorful design focused on readability and usability.
-
-* **Project Showcase**
-  Displays selected academic and personal projects with technologies and repository links.
-
-* **Resume Access**
-  Includes direct access to my current resume.
-
-* **Programming Profiles**
-  Provides links to my GitHub, Codeforces, CodeChef, and Kaggle profiles.
-
-* **Smooth Navigation**
-  Simple navigation between different portfolio sections.
-
-* **Vercel Deployment**
-  Deployed and hosted using Vercel.
-
----
-
-## 🛠️ Technology Stack
-
-### Frontend
-
-| Technology     | Usage                                   |
-| -------------- | --------------------------------------- |
-| **React**      | Building the user interface             |
-| **Vite**       | Development server and production build |
-| **JavaScript** | Application logic                       |
-| **HTML5**      | Page structure                          |
-| **CSS3**       | Styling and responsive design           |
-
-### Development Tools
-
-| Tool        | Usage                  |
-| ----------- | ---------------------- |
-| **Git**     | Version control        |
-| **GitHub**  | Source code management |
-| **VS Code** | Development            |
-| **Vercel**  | Deployment and hosting |
-
----
-
-## 📂 Project Structure
+## Project Structure
 
 ```text
 portfolio/
-│
 ├── public/
 │   ├── images/
-│   │   ├── saikat.png
-│   │   ├── UniversityManagementSystem.png
-│   │   ├── AutonomousNavigationCar.jpeg
-│   │   └── EdTech.png
-│   │
 │   └── resume.pdf
-│
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.jsx
@@ -135,288 +81,141 @@ portfolio/
 │   │   ├── Education.jsx
 │   │   ├── Contact.jsx
 │   │   └── Footer.jsx
-│   │
 │   ├── data/
 │   │   └── portfolioData.js
-│   │
 │   ├── App.jsx
 │   ├── App.css
 │   ├── index.css
 │   └── main.jsx
-│
 ├── index.html
 ├── package.json
 ├── vite.config.js
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
----
+## Getting Started
 
-## ▶️ Running the Project
+### Prerequisites
 
-### Requirements
+- Node.js 18+ (or a version supported by the installed Vite release)
+- npm
+- Git
 
-Make sure you have:
+### Installation
 
-* **Node.js 18+**
-* **npm**
-
-### Clone the Repository
+Clone the repository:
 
 ```bash
 git clone https://github.com/SaikatTalukder7/portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
 cd portfolio
 ```
 
-### Install Dependencies
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-### Start Development Server
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-The terminal will provide the local development URL.
+Open the local development URL provided in the terminal.
 
----
+## Production Build
 
-## 📦 Production Build
-
-Create an optimized production build:
+Generate an optimized production build:
 
 ```bash
 npm run build
 ```
 
-The generated files will be placed inside:
+The production files are generated in the `dist/` directory.
 
-```text
-dist/
-```
-
-To preview the production build locally:
+Preview the production build locally:
 
 ```bash
 npm run preview
 ```
 
----
+## Deployment
 
-## 🚀 Deployment
+The portfolio is hosted on both Vercel and Netlify, with GitHub integration for automated builds and deployments.
 
-The portfolio is deployed using **Vercel** and connected to the GitHub repository.
+### Deployment Workflow
 
-### Deployment Flow
-
-```text
-Local Development
-       ↓
-      Git
-       ↓
-    GitHub
-       ↓
-    Vercel
-       ↓
- Live Portfolio
+```mermaid
+flowchart TD
+    A[Local Development] --> B[Git]
+    B --> C[GitHub - main]
+    C --> D[Vercel]
+    C --> E[Netlify]
+    D --> F[Live Portfolio]
+    E --> G[Live Portfolio]
 ```
 
-**Live Website:**
-https://saikattalukder7.vercel.app/
+### Build Configuration
 
-Future changes can be pushed to GitHub and deployed through the connected Vercel project.
+| Configuration | Value |
+|---------------|-------|
+| Framework | React + Vite |
+| Production Branch | `main` |
+| Install Command | `npm install` |
+| Build Command | `npm run build` |
+| Output Directory | `dist` |
 
----
+Changes pushed to the connected production branch trigger new deployments when automatic deployment is enabled.
 
-## 💼 Featured Projects
+## Career Focus
 
-### 🎓 University Management System
+My current interests and learning areas include:
 
-**Technologies:** Java · Java Swing · Java AWT
+- Cloud Computing and Infrastructure
+- DevOps and Automation
+- Python and Backend Development
+- Linux and Containerization
+- Software Engineering
+- Research and Emerging Technologies
 
-A desktop-based university management application developed as an academic project.
+I am interested in internships, research collaborations, and opportunities to contribute to real-world software and cloud infrastructure projects.
 
-Main functionality includes:
+## Author
 
-* Student registration
-* Student information management
-* Student updating and deletion
-* Department information
-* Admission-related functionality
-* Login system
+**Saikat Talukder**
 
-**Repository:**
-https://github.com/SaikatTalukder7/University_Management_System
+B.Sc. in Computer Science & Engineering  
+Metropolitan University, Bangladesh
 
----
+| Platform | Profile |
+|----------|---------|
+| Email | [saikat60mu@gmail.com](mailto:saikat60mu@gmail.com) |
+| GitHub | [SaikatTalukder7](https://github.com/SaikatTalukder7) |
+| LinkedIn | [Saikat Talukder](https://linkedin.com/in/saikattalukder7) |
+| Codeforces | [SaikatTalukder](https://codeforces.com/profile/SaikatTalukder) |
+| CodeChef | [saikatt07](https://www.codechef.com/users/saikatt07) |
+| Kaggle | [Saikat Talukder](https://www.kaggle.com/saikattalukder7) |
 
-### 🚗 Autonomous Navigation Car
+## License
 
-**Technologies:** C/C++ · Arduino · Sensors · Microcontroller
-
-An autonomous car project designed to detect obstacles and navigate its environment using sensors and microcontroller-based control.
-
-**Repository:**
-https://github.com/SaikatTalukder7/Autonomous-Navigation-Car
-
----
-
-### 📚 Ed-Tech Platform
-
-**Technologies:** React · JavaScript · Node.js · Express.js · MySQL
-
-A full-stack educational platform focused on online learning and course management.
-
-Features include:
-
-* Course browsing
-* Course details
-* Enrolled courses
-* Payment functionality
-* Course creation
-* Course management
-
-**Repository:**
-https://github.com/SaikatTalukder7/Ed-tech
-
----
-
-### 📖 Library Book Manager
-
-**Technology:** Python
-
-A Python-based application developed for managing library book information.
-
-**Repository:**
-https://github.com/SaikatTalukder7/library-book-manager
-
----
-
-## 🎓 Education
-
-### B.Sc. in Computer Science & Engineering
-
-**Metropolitan University, Bangladesh**
-
-**Current Status:** 3rd Year
-**CGPA:** 3.50
-
-### Relevant Coursework
-
-* Structured Programming
-* Data Structures
-* Algorithms
-* Operating Systems
-* Computer Organization & Architecture
-* Communication Engineering
-* Database Management Systems
-* Software Engineering & Design Patterns
-* Theory of Computation
-* Artificial Intelligence
-
----
-
-## 🧠 Technical Skills
-
-### Programming Languages
-
-`C` · `C++` · `Python` · `Java` · `JavaScript` · `SQL` · `Bash`
-
-### Web & Backend
-
-`HTML` · `CSS` · `React` · `Node.js` · `Express.js` · `Axios`
-
-### Database & Tools
-
-`MySQL` · `XAMPP` · `Git` · `GitHub` · `Linux`
-
-### Areas of Interest
-
-`Cloud Computing` · `DevOps` · `Backend Development` · `Software Engineering` · `Problem Solving` · `Competitive Programming`
-
-### Currently Learning
-
-`Linux & Command Line` · `AWS` · `Docker` · `Cloud Computing`
-
----
-
-## 📜 Certifications & Learning
-
-* **Programming for Everybody (Getting Started with Python)** — Coursera
-* **Mastering Python: From Zero to Hero**
-* **CS50P: Introduction to Programming with Python**
-
-### Current Learning Path
-
-```text
-Python
-   ↓
-Linux
-   ↓
-Cloud Computing
-   ↓
-AWS
-   ↓
-Docker
-   ↓
-DevOps
-```
-
----
-
-## 🏆 Programming Profiles
-
-| Platform          | Profile                                                         |
-| ----------------- | --------------------------------------------------------------- |
-| 🟣 **GitHub**     | [SaikatTalukder7](https://github.com/SaikatTalukder7)           |
-| 🏆 **Codeforces** | [SaikatTalukder](https://codeforces.com/profile/SaikatTalukder) |
-| 🟠 **CodeChef**   | [saikatt07](https://www.codechef.com/users/saikatt07)           |
-| 📊 **Kaggle**     | [Saikat Talukder](https://www.kaggle.com/saikattalukder7)       |
-
----
-
-## 🎯 Career Interests
-
-My current career interests include:
-
-* **Python-based Cloud & DevOps**
-* **Cloud Infrastructure**
-* **Backend Development**
-* **Software Engineering**
-* **Cloud Computing**
-* **Research & Emerging Technologies**
-
-I am interested in opportunities involving:
-
-* Internship opportunities
-* Research collaborations
-* Software development projects
-* Cloud and DevOps projects
-* Technology-focused collaborations
-
----
-
-## 📬 Contact
-
-Feel free to reach out for internships, research collaborations, software development projects, or technical collaborations.
-
-| Platform          | Contact                                                         |
-| ----------------- | --------------------------------------------------------------- |
-| 📧 **Email**      | [saikat60mu@gmail.com](mailto:saikat60mu@gmail.com)             |
-| 💼 **LinkedIn**   | [Saikat Talukder](https://linkedin.com/in/saikattalukder7)      |
-| 🐙 **GitHub**     | [SaikatTalukder7](https://github.com/SaikatTalukder7)           |
-| 🏆 **Codeforces** | [SaikatTalukder](https://codeforces.com/profile/SaikatTalukder) |
-| 🟠 **CodeChef**   | [saikatt07](https://www.codechef.com/users/saikatt07)           |
-| 📊 **Kaggle**     | [Saikat Talukder](https://www.kaggle.com/saikattalukder7)       |
-| 📱 **WhatsApp**   | [+880 1932283514](https://wa.me/8801932283514)                  |
-
----
-
-## 📄 License
-
-This project is open source and available under the **MIT License**.
+This project is available under the MIT License.
 
 See the [LICENSE](LICENSE) file for details.
+
+---
+
+<p align="center">
+  Designed and developed by
+  <a href="https://github.com/SaikatTalukder7">Saikat Talukder</a>
+</p>
+
+<p align="center">
+  Learning continuously. Building with purpose.
+</p>
