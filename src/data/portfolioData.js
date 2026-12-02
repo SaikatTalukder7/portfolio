@@ -86,6 +86,23 @@ export const skills = {
 
 export const projects = [
   {
+    title: 'FitTrack',
+    description:
+      'A full-stack smart gym management and fitness tracking system featuring membership management, attendance tracking, workout planning, fitness progress monitoring, payment management, and role-based admin and customer dashboards.',
+    tech: [
+      'React',
+      'Vite',
+      'JavaScript',
+      'Tailwind CSS',
+      'Node.js',
+      'Express.js',
+      'MongoDB Atlas',
+      'JWT',
+    ],
+    link: 'https://github.com/SaikatTalukder7/FitTrack',
+    image: '/images/FitTrack.png',
+  },
+  {
     title: 'University Management System',
     description:
       'A Java desktop application for managing student records and university information, including adding, updating, and deleting records, viewing department details, admission rules, and user login.',
@@ -155,21 +172,21 @@ export const projects = [
     image: '/images/SkyCast.png',
   },
   {
-  title: 'X O Tic Tac Toe',
-  description:
-    'A modern Tic Tac Toe game featuring three visual themes and three game modes, including AI opponent, local multiplayer, and online multiplayer with shareable invite links.',
-  tech: [
-    'React',
-    'Vite',
-    'JavaScript',
-    'CSS3',
-    'PeerJS',
-    'WebRTC',
-  ],
-  link: 'https://github.com/SaikatTalukder7/tic-tac-toe',
-  liveLink: 'https://tictactoesaikat.vercel.app/',
-  image: '/images/TicTacToe.png',
-},
+    title: 'X O Tic Tac Toe',
+    description:
+      'A modern Tic Tac Toe game featuring three visual themes and three game modes, including AI opponent, local multiplayer, and online multiplayer with shareable invite links.',
+    tech: [
+      'React',
+      'Vite',
+      'JavaScript',
+      'CSS3',
+      'PeerJS',
+      'WebRTC',
+    ],
+    link: 'https://github.com/SaikatTalukder7/tic-tac-toe',
+    liveLink: 'https://tictactoesaikat.vercel.app/',
+    image: '/images/TicTacToe.png',
+  },
 ]
 
 
