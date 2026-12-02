@@ -99,7 +99,7 @@ export const projects = [
       'CSS3',
     ],
     link: 'https://github.com/SaikatTalukder7/FitTrack',
-    live: 'https://fittrack7.vercel.app/',
+    liveLink: 'https://fittrack7.vercel.app/',
     image: '/images/FitTrack.png',
   },
   {
