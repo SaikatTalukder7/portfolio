@@ -88,18 +88,18 @@ export const projects = [
   {
     title: 'FitTrack',
     description:
-      'A full-stack smart gym management and fitness tracking system featuring membership management, attendance tracking, workout planning, fitness progress monitoring, payment management, and role-based admin and customer dashboards.',
+      'A full-stack gym management and fitness tracking system featuring membership management, attendance tracking, workout planning, fitness progress monitoring, payment management, and dedicated admin and customer dashboards.',
     tech: [
       'React',
       'Vite',
       'JavaScript',
-      'Tailwind CSS',
       'Node.js',
       'Express.js',
-      'MongoDB Atlas',
-      'JWT',
+      'MongoDB',
+      'CSS3',
     ],
     link: 'https://github.com/SaikatTalukder7/FitTrack',
+    live: 'https://fittrack7.vercel.app/',
     image: '/images/FitTrack.png',
   },
   {
