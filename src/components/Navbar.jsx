@@ -31,6 +31,14 @@ function Navbar() {
   const [theme, setTheme] = useState(() => {
     const saved = localStorage.getItem('theme-preference')
     if (saved === 'light' || saved === 'dark') return saved
+
+    // Purono 'theme' key thakle seta migrate kore notun browser preference-e niye jabo
+    const legacy = localStorage.getItem('theme')
+    if (legacy === 'light' || legacy === 'dark') {
+      localStorage.setItem('theme-preference', legacy)
+      return legacy
+    }
+
     return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
   })
 

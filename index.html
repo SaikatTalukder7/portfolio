@@ -10,6 +10,11 @@
       (function () {
         try {
           var saved = localStorage.getItem('theme-preference')
+          var legacy = localStorage.getItem('theme')
+          if (!saved && (legacy === 'light' || legacy === 'dark')) {
+            saved = legacy
+            localStorage.setItem('theme-preference', legacy)
+          }
           var theme = saved === 'light' || saved === 'dark'
             ? saved
             : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
