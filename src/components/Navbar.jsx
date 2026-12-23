@@ -27,54 +27,16 @@ function Navbar() {
   // Scroll progress bar
   const progressRef = useRef(null)
 
-  // Browser/tab memory thake theme. Na thakle device/browser er system theme use hobe
+  // Current theme rakhe
   const [theme, setTheme] = useState(() => {
-    const saved = localStorage.getItem('theme-preference')
-    if (saved === 'light' || saved === 'dark') return saved
-
-    // Purono 'theme' key thakle seta migrate kore notun browser preference-e niye jabo
-    const legacy = localStorage.getItem('theme')
-    if (legacy === 'light' || legacy === 'dark') {
-      localStorage.setItem('theme-preference', legacy)
-      return legacy
-    }
-
-    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+    return localStorage.getItem('theme') || 'dark'
   })
 
-  // Theme change hole HTML attribute update kori
+  // Theme apply kore and browser e save kore
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme)
+    localStorage.setItem('theme', theme)
   }, [theme])
-
-  // Kono manual theme save na thakle system theme change onujayi update hobe
-  useEffect(() => {
-    const media = window.matchMedia('(prefers-color-scheme: light)')
-    const followSystem = () => {
-      const saved = localStorage.getItem('theme-preference')
-      if (saved !== 'light' && saved !== 'dark') {
-        setTheme(media.matches ? 'light' : 'dark')
-      }
-    }
-
-    media.addEventListener?.('change', followSystem)
-    return () => media.removeEventListener?.('change', followSystem)
-  }, [])
-
-  // Same browser er different tabs-e theme preference sync thakbe
-  useEffect(() => {
-    const followStorage = (event) => {
-      if (event.key !== 'theme-preference') return
-      if (event.newValue === 'light' || event.newValue === 'dark') {
-        setTheme(event.newValue)
-      } else {
-        setTheme(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
-      }
-    }
-
-    window.addEventListener('storage', followStorage)
-    return () => window.removeEventListener('storage', followStorage)
-  }, [])
 
   // Scroll korle progress bar bhore and shadow ashe
   useEffect(() => {
@@ -136,11 +98,7 @@ function Navbar() {
   const closeMenu = () => setOpen(false)
 
   const toggleTheme = () => {
-    setTheme((prev) => {
-      const next = prev === 'dark' ? 'light' : 'dark'
-      localStorage.setItem('theme-preference', next)
-      return next
-    })
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))
   }
 
   return (
