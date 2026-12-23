@@ -27,16 +27,46 @@ function Navbar() {
   // Scroll progress bar
   const progressRef = useRef(null)
 
-  // Current theme rakhe
+  // Browser/tab memory thake theme. Na thakle device/browser er system theme use hobe
   const [theme, setTheme] = useState(() => {
-    return localStorage.getItem('theme') || 'dark'
+    const saved = localStorage.getItem('theme-preference')
+    if (saved === 'light' || saved === 'dark') return saved
+    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
   })
 
-  // Theme apply kore and browser e save kore
+  // Theme change hole HTML attribute update kori
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme)
-    localStorage.setItem('theme', theme)
   }, [theme])
+
+  // Kono manual theme save na thakle system theme change onujayi update hobe
+  useEffect(() => {
+    const media = window.matchMedia('(prefers-color-scheme: light)')
+    const followSystem = () => {
+      const saved = localStorage.getItem('theme-preference')
+      if (saved !== 'light' && saved !== 'dark') {
+        setTheme(media.matches ? 'light' : 'dark')
+      }
+    }
+
+    media.addEventListener?.('change', followSystem)
+    return () => media.removeEventListener?.('change', followSystem)
+  }, [])
+
+  // Same browser er different tabs-e theme preference sync thakbe
+  useEffect(() => {
+    const followStorage = (event) => {
+      if (event.key !== 'theme-preference') return
+      if (event.newValue === 'light' || event.newValue === 'dark') {
+        setTheme(event.newValue)
+      } else {
+        setTheme(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+      }
+    }
+
+    window.addEventListener('storage', followStorage)
+    return () => window.removeEventListener('storage', followStorage)
+  }, [])
 
   // Scroll korle progress bar bhore and shadow ashe
   useEffect(() => {
@@ -98,7 +128,11 @@ function Navbar() {
   const closeMenu = () => setOpen(false)
 
   const toggleTheme = () => {
-    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))
+    setTheme((prev) => {
+      const next = prev === 'dark' ? 'light' : 'dark'
+      localStorage.setItem('theme-preference', next)
+      return next
+    })
   }
 
   return (
